@@ -1,0 +1,6 @@
+{
+  "name": "cozy-weather",
+  "version": "0.1.0",
+  "description": "Snow or rain falling softly behind the conversation, with three intensities and optional sound.",
+  "types": "./types/index.d.ts"
+}

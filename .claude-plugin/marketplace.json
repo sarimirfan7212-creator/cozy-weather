@@ -1,0 +1,5 @@
+{
+  "name": "cozy-weather",
+  "owner": { "name": "sarimirfan7212-creator" },
+  "plugins": [{ "name": "cozy-weather", "source": "./" }]
+}
